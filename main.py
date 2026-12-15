@@ -16,7 +16,7 @@ PART_SIZE = 420
 PART_OVERLAP = 90
 TAKE_TOP = 4
 MAX_DIST = 1.2
-PORT = 8082
+PORT = 8080
 
 
 # ═══════════════ ЧАНКИНГ ═══════════════
